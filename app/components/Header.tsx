@@ -52,7 +52,7 @@ export function Header({ language, setLanguage, t }: HeaderProps) {
           </motion.div>
 
           <motion.nav 
-            className="hidden md:flex items-center space-x-8 z-10"
+            className="hidden lg:flex items-center space-x-6 xl:space-x-8 z-10"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ 
@@ -67,6 +67,8 @@ export function Header({ language, setLanguage, t }: HeaderProps) {
               { href: "#gallery", text: t.nav.gallery },
               { href: "#services", text: t.nav.services },
               { href: "#restoration", text: t.nav.restoration },
+              { href: "#cleaning", text: t.nav.cleaning },
+              { href: "#repair", text: t.nav.repair },
               { href: "#contact", text: t.nav.contact },
             ].map((item, index) => (
               <motion.a
@@ -187,7 +189,7 @@ export function Header({ language, setLanguage, t }: HeaderProps) {
 
             <motion.button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="md:hidden p-2 text-white border-2 border-white/20 bg-black hover:bg-red-600 transition-all"
+              className="lg:hidden p-2 text-white border-2 border-white/20 bg-black hover:bg-red-600 transition-all"
               whileHover={{ 
                 scale: 1.05
               }}
@@ -219,7 +221,7 @@ export function Header({ language, setLanguage, t }: HeaderProps) {
         <AnimatePresence>
           {mobileMenuOpen && (
             <motion.div 
-              className="md:hidden border-t-2 border-red-600 py-4 space-y-2 bg-black shadow-2xl"
+              className="lg:hidden border-t-2 border-red-600 py-4 space-y-2 bg-black shadow-2xl"
               variants={mobileMenuAnimation}
               initial="hidden"
               animate="visible"
@@ -231,6 +233,8 @@ export function Header({ language, setLanguage, t }: HeaderProps) {
                 { href: "#gallery", text: t.nav.gallery, special: false },
                 { href: "#services", text: t.nav.services, special: false },
                 { href: "#restoration", text: t.nav.restoration, special: false },
+                { href: "#cleaning", text: t.nav.cleaning, special: false },
+                { href: "#repair", text: t.nav.repair, special: false },
                 { href: "#contact", text: t.nav.contact, special: false },
                 { href: "tel:6264222271", text: t.nav.phone, special: true },
               ].map((item, index) => (

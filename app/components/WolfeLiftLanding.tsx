@@ -7,6 +7,8 @@ import { EquipmentSection } from "./EquipmentSection";
 import { VerticalMediaGallery } from "./VerticalMediaGallery";
 import { WhyChooseSection } from "./WhyChooseSection";
 import { RestorationSection } from "./RestorationSection";
+import { CleaningSection } from "./CleaningSection";
+import { RepairSection } from "./RepairSection";
 import { ContactSection } from "./ContactSection";
 import { Footer } from "./Footer";
 import { MobileContactBar } from "./MobileContactBar";
@@ -51,6 +53,12 @@ export function WolfeLiftLanding() {
           </div>
           <div id="restoration">
             <RestorationSection t={t} />
+          </div>
+          <div id="cleaning">
+            <CleaningSection t={t} />
+          </div>
+          <div id="repair">
+            <RepairSection t={t} />
           </div>
           <div id="contact">
             <ContactSection t={t} />

@@ -124,6 +124,8 @@ export function Footer({ t }: FooterProps) {
                 { href: "#gallery", text: t.nav.gallery },
                 { href: "#services", text: t.nav.services },
                 { href: "#restoration", text: t.nav.restoration },
+                { href: "#cleaning", text: t.nav.cleaning },
+                { href: "#repair", text: t.nav.repair },
                 { href: "#contact", text: t.nav.contact },
               ].map((link, index) => (
                 <motion.a
